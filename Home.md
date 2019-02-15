@@ -1,1 +1,1 @@
-Welcome to the PageMenu wiki!
+Updated the PageMenu wiki!
